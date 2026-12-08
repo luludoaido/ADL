@@ -1,0 +1,8 @@
+# CT-Scans und Cache: Patientendaten, sehr gross -> nie committen
+*.nii
+*.nii.gz
+cache/
+*.pt
+# macOS / R
+.DS_Store
+.Rapp.history

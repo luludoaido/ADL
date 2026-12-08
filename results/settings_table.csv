@@ -1,0 +1,7 @@
+setting,parameters (M),trainable (M),tokens,sec / patient
+CNN,3.8,3.8,,
+"ViT, patch 8",13.2,13.2,4800,
+"ViT, patch 16",14.4,14.4,600,
+"ViT, patch 32",36.2,36.2,75,
+CT-FM frozen,78.2,0.4,,
+"CT-FM, last stage trained",78.2,57.0,,
